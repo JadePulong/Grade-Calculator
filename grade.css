@@ -1,0 +1,157 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px
+}
+
+html, body{
+    width: 100vw;
+    max-width: 100%;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* START SCREEN */
+#titleContainer{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(20, 18, 53);
+}
+
+#titleContainer h1{
+    color: white;
+    font-size: 5em;
+}
+
+#titleContainer button{
+    border: none;
+    width: 300px;
+    height: 40px;
+    font-size: 1.5em;
+    border-radius: 20px;
+}
+
+/* GRADE INPUT SCREEN */
+#container{
+    display: none;
+    width: 100%;
+    height: 100vh;
+    grid-template-rows: 100% 1fr;
+    background-color: rgb(224, 224, 182);
+}
+
+#header{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(20, 18, 53);
+    color: white;
+}
+
+#headerTitle{
+    font-size: 5em;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 50px 0 50px;
+    height: 100%;
+    width: 100%;
+}
+
+.gradeInput{
+    background-color: rgb(20, 18, 53);
+    width: 100%;
+    height: 95%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 50px;
+}
+
+.subjects{
+    width: 24%;
+    height: 30vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gradeInput h1{
+    font-size: 2em;
+    color: white;
+    width: 90%;
+    align-self: flex-end;
+}
+
+.gradeInputDiv{
+    width: 90%;
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.gradeInputDiv input{
+    width: 90px;
+    height: 1.5em;
+    border-radius: 10px;
+    font-size: 1.5em;
+    text-align: center;
+}
+
+.submitButton input{
+    border: none;
+    width: 300px;
+    height: 2em;
+    border-radius: 10px;
+    font-size: 1.5em;
+}
+
+@keyframes gradeOn {
+    from{
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(20, 18, 53);
+    }
+
+    to{
+        height: 100%;
+        width: 100%;
+        display: flex;
+        align-self: flex-start;
+        background-color: rgb(20, 18, 53);
+        justify-content: center;
+        align-items: center;
+        color: rgb(255, 255, 255);
+    }
+}
+
+@keyframes gradeOnH1 {
+    from{font-size: 5em;}
+    to{font-size: 2em;}
+}
+
+@keyframes slideUp {
+    from{
+        grid-template-rows: 100% auto;
+    }
+
+    to{
+        grid-template-rows: 80px 1fr;
+    }
+}
